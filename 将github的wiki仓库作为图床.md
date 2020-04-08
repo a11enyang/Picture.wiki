@@ -10,7 +10,8 @@
 
 #### 然后通过一些列的add commit push ，上传图片到图床
 
-#### 上传图片的完整路径是：https://raw.githubusercontent.com/wiki/[username]/[repository]/[filename]
+#### 上传图片的完整路径是：https://raw.githubusercontent.com/wiki/a11enyang/Picture/[filename]
 
 
 > 参考链接：https://www.jianshu.com/p/bd5c1b33d2c5
+
